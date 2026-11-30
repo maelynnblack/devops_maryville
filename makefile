@@ -1,13 +1,10 @@
-all:  hello.exe
+all: helloworld.exe
 
-hello.exe:  hello.o
+helloworld.exe: helloworld.o
+	gcc -o helloworld.exe helloworld.o
 
-      gcc -o hello.exe hello.o
-
-hello.o:  hello.c
-
-     gcc -c hello.c
+helloworld.o: helloworld.c
+	gcc -c helloworld.c
 
 clean:
-
-     rm hello.o hello.exe
+	rm -f helloworld.o helloworld.exe
