@@ -1,10 +1,10 @@
-all: helloworld.exe
+all: catalog.exe
 
-helloworld.exe: helloworld.o
-	gcc -o helloworld.exe helloworld.o
+catalog.exe: catalog.o
+	gcc -o catalog.exe catalog.o
 
-helloworld.o: helloworld.c
-	gcc -c helloworld.c
+BookCatalog.o: catalog.c
+	gcc -c catalog.c
 
 clean:
-	rm -f helloworld.o helloworld.exe
+	rm -f catalog.o catalog.exe
