@@ -1,10 +1,10 @@
-all: catalog.exe
+all: catalog.exe catalog.xml
 
-catalog.exe: catalog.o
-	gcc -o catalog.exe catalog.o
+catalog.exe: catalog.cpp
+	g++ catalog.cpp -o catalog.exe
 
-BookCatalog.o: catalog.c
-	gcc -c catalog.c
+catalog.xml:
+	cp catalog.xml catalog.xml
 
 clean:
-	rm -f catalog.o catalog.exe
+	rm -f catalog.exe
