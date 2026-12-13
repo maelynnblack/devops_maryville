@@ -117,4 +117,12 @@
       integrated into a comprehensive development 
       environment.</description>
    </book>
+   <book id="bk113">
+    <author>Sarah J. Maas</author>
+    <title>Queen of Shadows</title>
+    <genre>Fantasy</genre>
+    <price>18.99</price>
+    <publish_date>2015-09-01</publish_date>
+    <description>Fourth book in the Throne of Glass series.</description>
+   </book>
 </catalog>
